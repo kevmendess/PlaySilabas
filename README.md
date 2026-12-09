@@ -1,6 +1,7 @@
 <div align="center">
-
-# PlaySílabas
+<img src="./src/assets/inicio/logo_playsilabas.png" alt="Logo PlaySílabas" width="350" />
+  
+<!-- # PlaySílabas -->
 
 ### Jogo Educacional Interativo de Alfabetização e Consciência Fonológica
 
